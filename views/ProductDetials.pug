@@ -1,0 +1,25 @@
+html 
+    head 
+        title know more 
+        include includes/head.pug
+    body
+        .bg-dark
+            .container
+                .row.justify-content-center 
+                    .col-md-5
+                        .card.shadow.text-center.p-4
+                            img.img-fluid.mx-auto.mb-3(
+                                src=data.image
+                                alt=data.title 
+                                style="height=200px;width=200px;object-fit:cover"
+                            )
+                            .card-body.text-center
+                                h1.fw-bold.text-primary= data.title
+                                p.text-muted.mb-3= data.description
+                                h4.fw-bold.text-success.mb-2 Price: #{data.price}/-      
+                                span.badge.bg-info.text-dark.mb-3= data.category
+                                .d-flex.justify-content-center.mt-3
+                                    if incart
+                                        a.btn.btn-warning.fw-bold.px-4(href="/gotocart") Go to cart
+                                    else 
+                                        a.btn.btn-primary.fw-bold.px-4(href=`/addtocart/${data['_id']}`) Add to cart

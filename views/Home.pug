@@ -1,0 +1,29 @@
+html 
+    head 
+       include includes/head.pug
+    body 
+        header.sticky-top.bg-dark.text-white.py-3 
+            h1.text-center.fw-bold.mb-3  Welcome to Vijay's Stores 
+            nav 
+                ul.list-unstyled.d-flex.justify-content-center.gap-4.mb-0
+                    li
+                        a.nav-link.text-white.fw-bold.text-decoration-underline(href="/") Home 
+                    li
+                        a.nav-link.text-white.fw-bold.text-decoration-underline(href="/aboutus.html") About Us
+                    li
+                        a.nav-link.text-white.fw-bold.text-decoration-underline(href="/contact.html") Contact 
+                    li 
+                        a.nav-link.text-warning.fw-bold(href="/gotocart") Gotocart
+
+        main 
+            section.d-flex.flex-wrap.mx-5.justify-content-between
+                each product in products 
+                    div.card(style="width : 270px; text-align:center; margin:5px")
+                        img.card-img-top(src=product.image alt=product.title style="height:250px; width:270px")
+                        .card-body
+                            b.card-title= product.title
+                            p.card-text= product.description && product.description.slice(0,40)
+                            a.btn.btn-primary(href=`/knowmore/${product._id}`) Know More
+                        
+        footer 
+            p &copy 2025 Vijay's Stores, All rights reserved.

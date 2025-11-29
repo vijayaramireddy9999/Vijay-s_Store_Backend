@@ -1,0 +1,42 @@
+phase-1:
+
+1. install all required dependcies..
+
+2.create server.js and run it.
+
+3.create a database for ecommerce in mongodb. - naming is imp .
+
+4.connect the database in the server. - mongoose.connnect()
+
+5.create a model folder and add products.model.js and create a model and export..
+
+6.check whether data is comming or not in server.js in main route. - find()
+
+
+phase-2 : Home page
+
+1.craeta a view and craete a home.pug file
+
+2.create home page profile - cards , data displaying and etc.
+
+3.o/p we can have the products.
+
+
+phase-3:product detials
+
+1.ctreate a pug file for this and also write route.
+
+2.use findbyid method in route to get detials.
+
+3.add a addtoart btn , if user is avail give cart else, give home/login..
+
+
+phase-4:Login 
+
+1.craete a public folder and a login page and alos a write login route
+
+2.check the cond if user is avail or not - by session and etc.
+
+3.install and import session and app.use(session({ : })).
+
+4.
